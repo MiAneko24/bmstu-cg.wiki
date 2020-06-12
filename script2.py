@@ -12,6 +12,6 @@ for i in range(1, 46):
     title = f.readline().strip()
     f.close()
 
-    link = '[' + title + ']' + '(./' + filename[:-3] + ')\n'
+    link = '[' + title[2:] + ']' + '(./' + filename[:-3] + ')\n'
     sidebar.write(link)
     home.write('| ' + link + ' | ' + '🙁 ' + ' |\n')
