@@ -59,8 +59,8 @@ y' = yc + (x - xc) * sinθ + (y - yc) * cosθ
 
 Формулы:
 ```
-y' = yc + (y - yc) * cos - (z - zc) * sinθ
-z' = zc + (z - zc) * cos + (y - yc) * sinθ
+y' = yc + (y - yc) * cosθ - (z - zc) * sinθ
+z' = zc + (z - zc) * cosθ + (y - yc) * sinθ
 ```
 
 Матрица преобразований (вокруг OY):
