@@ -251,8 +251,6 @@ t отрицателен и пересечение с отсекателем и�
 
 ![](https://sun1-22.userapi.com/uNNpByBzbzSvcvyvplnIU4e8xq3Nj6fmAaEq-g/ArceV4z5feg.jpg)
 
-![](https://sun1-29.userapi.com/YoQr20jmE07OJLrop__K_Jj7rD884pLxSfB2sA/TBskA_E8dOU.jpg)
-
 ![Мама, я хотел умереть](https://sun9-29.userapi.com/YoQr20jmE07OJLrop__K_Jj7rD884pLxSfB2sA/TBskA_E8dOU.jpg)
 
 **Следующий вопрос:**  [16. Внутреннее и  внешнее отсечение.  Определение выпуклости многоугольника; определение нормали; разбиение невыпуклых многоугольников. Триангуляция многоугольников.](./exam16)
