@@ -61,7 +61,7 @@ T_4=1,если y>y_в,а иначе: 0
 
 ![](https://sun1-88.userapi.com/kR5zvQkUCpp3PC3omuQyboDERqCkkTOlnHcZ4g/GDxHzY0GRoQ.jpg)
 
-![](https://sun9-2.userapi.com/UwaRanN0feKlKwVufuKDtcpOD1recRa5HtHZqA/ZECQyr0m2pM.jpg)
+![](https://sun1-25.userapi.com/LprIDGzw-JD_qHy-Q2_tI-96QyAyf8b9EcIKkQ/gSPTz8tc6Yk.jpg)
 
 Сразу стоит обговорить тот факт, что для вида полностью невидимых отрезков, предоставленного на втором рисунке, с помощью простого анализа кодов концов отрезков определить полную невидимость не получается.
 
