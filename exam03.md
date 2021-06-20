@@ -119,7 +119,7 @@ while y >= 0 do
 ```
 
 
-## Из Курова
+## Из Курова (стр. 3-4)
 ![](https://media.discordapp.net/attachments/812395846007783445/856204348211855360/unknown.png)
 ![](https://media.discordapp.net/attachments/812395846007783445/856204417447493642/unknown.png)
 
